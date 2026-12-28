@@ -1007,7 +1007,7 @@ __metadata:
     jest: "npm:^30.5.2"
     jest-junit: "npm:^17.0.0"
     license-checker-rseidelsohn: "npm:^4.4.2"
-    lint-staged: "npm:^17.7.0"
+    lint-staged: "npm:^17.7.1"
     lodash: "npm:^4.18.1"
     mdast-util-from-markdown: "npm:^2.1.0"
     mdast-util-to-hast: "npm:^13.2.2"
@@ -1022,7 +1022,7 @@ __metadata:
     remark-gfm: "npm:^4.0.1"
     remark-parse: "npm:^11.0.0"
     remark-rehype: "npm:^11.1.2"
-    sort-package-json: "npm:^4.1.0"
+    sort-package-json: "npm:^4.2.1"
     ts-jest: "npm:^29.4.15"
     ts-node: "npm:^10.9.2"
     tsc-alias: "npm:^1.9.12"
@@ -3460,6 +3460,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"git-hooks-list@npm:^4.2.1":
+  version: 4.3.1
+  resolution: "git-hooks-list@npm:4.3.1"
+  checksum: 10c0/d2fef88e39be40b09fc9b594d04a7afa24daad2bb2f0c11a58fc8de0eec7ee7e646142d20a067566ee4b7c16cf7715784d23200da336d4fd89bf72b2547b4fe8
+  languageName: node
+  linkType: hard
+
 "glob-parent@npm:^5.1.2, glob-parent@npm:~5.1.2":
   version: 5.1.2
   resolution: "glob-parent@npm:5.1.2"
@@ -4802,9 +4809,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.7.0":
-  version: 17.7.0
-  resolution: "lint-staged@npm:17.7.0"
+"lint-staged@npm:^17.7.1":
+  version: 17.7.1
+  resolution: "lint-staged@npm:17.7.1"
   dependencies:
     picomatch: "npm:^4.0.7"
     string-argv: "npm:^0.4.0"
@@ -4815,7 +4822,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 10c0/dec222c7de410e3c5c365e95f2697406368a08184251cee59ba28ac9f0b7d52e35391a3083425f141da8402e85f3d12084cc4e0986a989545b84bc6c2f2c9434
+  checksum: 10c0/a4bfb09642cdd77e2e3938fefc2664a94bb326887b158426fbc00dd5ec482257bd448e838ef5682c294b3aa40af021be90fdaa362df3053d85ef5e5c5944f377
   languageName: node
   linkType: hard
 
@@ -6559,7 +6566,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sort-package-json@npm:^4.0.0, sort-package-json@npm:^4.1.0":
+"sort-object-keys@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "sort-object-keys@npm:2.1.0"
+  checksum: 10c0/3e10c4892c379800a920c83f943fd98b3d7cf3eb3db67b0470ead95f180c3fb95146e22ef176c4c71395537597deb8320a80ace8025c39eadc8da4b38ae26b5f
+  languageName: node
+  linkType: hard
+
+"sort-package-json@npm:^4.0.0":
   version: 4.1.0
   resolution: "sort-package-json@npm:4.1.0"
   dependencies:
@@ -6573,6 +6587,23 @@ __metadata:
   bin:
     sort-package-json: cli.js
   checksum: 10c0/3a34591f4671fde938078c1fe2d8874a1c4e74638c49269c2c0dfa02f2e9b2511cc705475d64db5dbba08c6aa109c56ad2440745f5646e30d4f599346e463e46
+  languageName: node
+  linkType: hard
+
+"sort-package-json@npm:^4.2.1":
+  version: 4.2.1
+  resolution: "sort-package-json@npm:4.2.1"
+  dependencies:
+    detect-indent: "npm:^7.0.2"
+    detect-newline: "npm:^4.0.1"
+    git-hooks-list: "npm:^4.2.1"
+    is-plain-obj: "npm:^4.1.0"
+    semver: "npm:^7.8.5"
+    sort-object-keys: "npm:^2.1.0"
+    tinyglobby: "npm:^0.2.17"
+  bin:
+    sort-package-json: cli.js
+  checksum: 10c0/57c9533c4fd1645bf1de761cfb5508cdfd43e24f493092a297c324ce408a7c6fb77ffe26ecd42248d3751b42d987e19b5a5675f6768f157f355216e4cca3f2e9
   languageName: node
   linkType: hard
 
@@ -6884,6 +6915,16 @@ __metadata:
     fdir: "npm:^6.5.0"
     picomatch: "npm:^4.0.3"
   checksum: 10c0/869c31490d0d88eedb8305d178d4c75e7463e820df5a9b9d388291daf93e8b1eb5de1dad1c1e139767e4269fe75f3b10d5009b2cc14db96ff98986920a186844
+  languageName: node
+  linkType: hard
+
+"tinyglobby@npm:^0.2.17":
+  version: 0.2.17
+  resolution: "tinyglobby@npm:0.2.17"
+  dependencies:
+    fdir: "npm:^6.5.0"
+    picomatch: "npm:^4.0.4"
+  checksum: 10c0/7f7bb0f197c88bc4b20c231e0deca4240ca3bf313a88f5a7fee93a872b84966a4d50220947c0455ad07a60b3b360961c5b7fd979222aeb716a9f99b412002e4c
   languageName: node
   linkType: hard
 
